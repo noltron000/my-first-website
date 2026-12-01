@@ -1,3 +1,5 @@
+[![CC BY 3.0 License](https://img.shields.io/badge/License-CC%20BY%203.0-blue.svg)](LICENSE.md)
+
 # My First Website
 *View the project live at **[https://projects.nebuloid.dev/my-first-website/](https://projects.nebuloid.dev/my-first-website/)**.*
 
