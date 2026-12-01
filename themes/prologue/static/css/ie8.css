@@ -15,22 +15,22 @@ article.last-child {
 
 /* Form */
 
-form input[type="text"],
-form input[type="email"],
-form input[type="password"],
+form input[type='text'],
+form input[type='email'],
+form input[type='password'],
 form select,
 form textarea {
-	-ms-behavior: url("assets/js/ie/PIE.htc");
+	-ms-behavior: url('assets/js/ie/PIE.htc');
 }
 
 /* Button */
 
-input[type="button"],
-input[type="submit"],
-input[type="reset"],
+input[type='button'],
+input[type='submit'],
+input[type='reset'],
 button,
 .button {
-	-ms-behavior: url("assets/js/ie/PIE.htc");
+	-ms-behavior: url('assets/js/ie/PIE.htc');
 }
 
 /* Header */
@@ -51,5 +51,5 @@ button,
 
 #main > section.cover {
 	background-position: auto;
-	-ms-behavior: url("assets/js/ie/backgroundsize.min.htc");
+	-ms-behavior: url('assets/js/ie/backgroundsize.min.htc');
 }
